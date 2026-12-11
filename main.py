@@ -1,6 +1,5 @@
 def greet(name):
-    return f"Hello, {name}! Welcome to Git."
-
+   return f"Hello there, {name}! Welcome to our AI learning project."
 def introduce():
     print("I am learning software engineering.")
 
